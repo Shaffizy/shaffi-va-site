@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shaffi Ibrahim-Ikoko — Virtual Assistant &amp; Operations Engineer</title>
+  <meta
+    name="description"
+    content="Shaffi Ibrahim-Ikoko — Tech-Savvy Virtual Assistant &amp; Operations Engineer. Executive admin, data &amp; spreadsheets, CRM systems, and AI automation. Start with a zero-risk 7-day free trial."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("shaffi-editorial-theme");
+        if (saved === "obsidian" || saved === "ivory" || saved === "merlot") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="intro-active">
+  <!-- One Piece Eyecatcher Three.js Wind-Flowing Bounty Poster Intro -->
+  <div class="bounty-intro" id="bountyIntro" aria-hidden="true">
+    <canvas class="bounty-three-canvas" id="bountyThreeCanvas"></canvas>
+    <div class="bounty-counter-anchor" id="bountyCounterAnchor">
+      <div class="bounty-counter-mask" id="bountyCounterMask">
+        <span class="bounty-counter-val" id="bountyCounterVal">000,000,000-</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Editorial Cursor Pill -->
+  <div class="cursor-pill mono" id="cursorPill" aria-hidden="true">View</div>
+
+  <!-- Quiet Top Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="shell topbar-inner">
+      <a href="#top" class="wordmark" aria-label="Shaffi Ibrahim-Ikoko Home">
+        <span class="wordmark-serif">Shaffi</span>
+        <span class="wordmark-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#work" class="nav-item">Work</a>
+        <a href="#practice" class="nav-item">Practice</a>
+        <a href="#practice" class="nav-item" data-jump-tab="trial">7-Day Trial</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <div class="topbar-end">
+        <div class="swatch-group" role="group" aria-label="Color theme">
+          <button
+            type="button"
+            class="swatch swatch-obsidian"
+            data-theme-set="obsidian"
+            aria-label="Obsidian theme"
+            aria-pressed="true"
+            title="Obsidian"
+          ></button>
+          <button
+            type="button"
+            class="swatch swatch-ivory"
+            data-theme-set="ivory"
+            aria-label="Ivory theme"
+            aria-pressed="false"
+            title="Ivory"
+          ></button>
+          <button
+            type="button"
+            class="swatch swatch-merlot"
+            data-theme-set="merlot"
+            aria-label="Merlot theme"
+            aria-pressed="false"
+            title="Merlot"
+          ></button>
+        </div>
+
+        <a href="assets/Shaffi_Ibrahim-Ikoko_VA_CV.pdf" target="_blank" rel="noopener" class="cv-pill mono">
+          CV &nearr;
+        </a>
+
+        <button
+          type="button"
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Sheet -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="shell mobile-menu-inner">
+        <nav class="mobile-links" aria-label="Mobile navigation">
+          <a href="#work">Selected Work</a>
+          <a href="#practice" data-jump-tab="services">What I Handle</a>
+          <a href="#practice" data-jump-tab="trial">7-Day Free Trial</a>
+          <a href="#practice" data-jump-tab="credentials">Retainers &amp; Proof</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="mobile-menu-foot">
+          <div class="swatch-group" role="group" aria-label="Color theme">
+            <button type="button" class="swatch swatch-obsidian" data-theme-set="obsidian" aria-label="Obsidian theme" aria-pressed="true"></button>
+            <button type="button" class="swatch swatch-ivory" data-theme-set="ivory" aria-label="Ivory theme" aria-pressed="false"></button>
+            <button type="button" class="swatch swatch-merlot" data-theme-set="merlot" aria-label="Merlot theme" aria-pressed="false"></button>
+          </div>
+          <a href="assets/Shaffi_Ibrahim-Ikoko_VA_CV.pdf" target="_blank" rel="noopener" class="mono text-link">
+            Download CV (PDF) &nearr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Chapter I: Sharp Split Hero (Pure Full-Bleed Close-Up Portrait) -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-copy-col">
+        <div class="hero-copy">
+          <p class="eyebrow mono">
+            <span class="live-dot" aria-hidden="true"></span>
+            VIRTUAL ASSISTANT &middot; OPERATIONS ENGINEER
+          </p>
+
+          <h1 class="hero-title">
+            <span class="title-sans">Shaffi</span>
+            <span class="title-serif">Ibrahim-Ikoko</span>
+          </h1>
+
+          <p class="hero-lead">
+            Calm executive execution across admin, data, CRM, and automation &mdash; starting with
+            <strong>10 hours of real work, free for seven days.</strong>
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn-solid">Start 7-day free trial</a>
+            <a href="#work" class="btn-outline">Selected work &darr;</a>
+          </div>
+
+          <div class="hero-footnote mono">
+            <span>LAGOS &middot; REMOTE WORLDWIDE</span>
+            <span>B.SC. SOFTWARE ENG. (4.2 GPA)</span>
+            <span>2 TRIAL SPOTS OPEN</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pure Sharp One Piece Wanted Poster Stack — Border Radius 0, Real Paper Burn -->
+      <div
+        class="hero-media-col"
+        id="portraitStage"
+        role="button"
+        tabindex="0"
+        aria-label="Shaffi Wanted Poster — click to gently burn to the next poster"
+      >
+        <img
+          src="assets/wanted-02-photo.webp?v=5"
+          alt="One Piece style Wanted poster of Shaffi — Wanted for Being Too Efficient"
+          class="portrait-img"
+          id="portraitFallback"
+        />
+        <canvas class="portrait-canvas" id="portraitCanvas" aria-hidden="true"></canvas>
+        <div class="portrait-veil" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Chapter II: Selected Work (Clean Numbered Rows with Real Screenshots) -->
+    <section class="section" id="work" aria-labelledby="workHeading">
+      <div class="shell">
+        <div class="section-bar">
+          <div>
+            <span class="mono section-kicker">01 &mdash; SELECTED WORK</span>
+            <h2 class="section-heading" id="workHeading">
+              Visual <em>Projects</em>
+            </h2>
+          </div>
+          <p class="section-note mono">08 LIVE &amp; SHIPPED BUILDS</p>
+        </div>
+
+        <div class="clean-rows" id="workRows">
+          <button type="button" class="clean-row" data-work="rhubix" data-cursor="View">
+            <span class="row-num">01</span>
+            <span class="row-strip">
+              <span class="row-thumb">
+                <img src="assets/proj-rhubix.png" alt="Rhubix Studio screenshot" loading="lazy" />
+              </span>
+              <span class="row-info">
+                <span class="row-title">RHUBIX STUDIO</span>
+                <span class="row-sub mono">Conversion Web Studio &middot; Live Site</span>
+              </span>
+              <span class="row-circle" aria-hidden="true"><span>&rarr;</span></span>
+            </span>
+          </button>
+
+          <button type="button" class="clean-row" data-work="insightblitz" data-cursor="View">
+            <span class="row-num">02</span>
+            <span class="row-strip">
+              <span class="row-thumb">
+                <img src="assets/proj-insightblitz.png" alt="InsightBlitz screenshot" loading="lazy" />
+              </span>
+              <span class="row-info">
+                <span class="row-title">INSIGHTBLITZ</span>
+                <span class="row-sub mono">Web3 GTM &amp; Growth Agency &middot; Live Site</span>
+              </span>
+              <span class="row-circle" aria-hidden="true"><span>&rarr;</span></span>
+            </span>
+          </button>
+
+          <button type="button" class="clean-row" data-work="aroda" data-cursor="View">
+            <span class="row-num">03</span>
+            <span class="row-strip">
+              <span class="row-thumb">
+                <img src="assets/proj-aroda.png" alt="Aroda screenshot" loading="lazy" />
+              </span>
+              <span class="row-info">
+                <span class="row-title">ARODA</span>
+                <span class="row-sub mono">Commerce Infrastructure &middot; Live Site</span>
+              </span>
+              <span class="row-circle" aria-hidden="true"><span>&rarr;</span></span>
+            </span>
+          </button>
+
+          <button type="button" class="clean-row" data-work="officehack" data-cursor="View">
+            <span class="row-num">04</span>
+            <span class="row-strip">
+              <span class="row-thumb">
+                <img src="assets/proj-officehack.png" alt="Office Hack screenshot" loading="lazy" />
+              </span>
+              <span class="row-info">
+                <span class="row-title">OFFICE HACK</span>
+                <span class="row-sub mono">35 Browser PDF Tools &middot; Live App</span>
+              </span>
+              <span class="row-circle" aria-hidden="true"><span>&rarr;</span></span>
+            </span>
+          </button>
+
+          <button type="button" class="clean-row" data-work="church" data-cursor="View">
+            <span class="row-num">05</span>
+            <span class="row-strip">
+              <span class="row-thumb">
+                <img src="assets/proj-church-manager.png" alt="Church Manager screenshot" loading="lazy" />
+              </span>
+              <span class="row-info">
+                <span class="row-title">CHURCH MANAGER</span>
+                <span class="row-sub mono">RBAC Operations &amp; Finance &middot; Live App</span>
+              </span>
+              <span class="row-circle" aria-hidden="true"><span>&rarr;</span></span>
+            </span>
+          </button>
+
+          <button type="button" class="clean-row" data-work="eha" data-cursor="View">
+            <span class="row-num">06</span>
+            <span class="row-strip">
+              <span class="row-thumb">
+                <img src="assets/proj-eha-chatbot.png" alt="EHA Legal AI Chatbot screenshot" loading="lazy" />
+              </span>
+              <span class="row-info">
+                <span class="row-title">EHA LEGAL AI CHATBOT</span>
+                <span class="row-sub mono">AI Intake &middot; Partners West Africa</span>
+              </span>
+              <span class="row-circle" aria-hidden="true"><span>&rarr;</span></span>
+            </span>
+          </button>
+
+          <button type="button" class="clean-row" data-work="waje" data-cursor="View">
+            <span class="row-num">07</span>
+            <span class="row-strip">
+              <span class="row-thumb">
+                <img src="assets/proj-waje-id.png" alt="Waje Digital ID System screenshot" loading="lazy" class="thumb-top" />
+              </span>
+              <span class="row-info">
+                <span class="row-title">WAJE DIGITAL ID SYSTEM</span>
+                <span class="row-sub mono">React JS &middot; Live Identity Verification</span>
+              </span>
+              <span class="row-circle" aria-hidden="true"><span>&rarr;</span></span>
+            </span>
+          </button>
+
+          <button type="button" class="clean-row" data-work="sumayyah" data-cursor="View">
+            <span class="row-num">08</span>
+            <span class="row-strip">
+              <span class="row-thumb">
+                <img src="assets/proj-sumayyah-clean.png" alt="Sumayyah Hassan Portfolio screenshot" loading="lazy" />
+              </span>
+              <span class="row-info">
+                <span class="row-title">SUMAYYAH HASSAN PORTFOLIO</span>
+                <span class="row-sub mono">Custom Web App &middot; SOC Engineer Brand</span>
+              </span>
+              <span class="row-circle" aria-hidden="true"><span>&rarr;</span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter III: Interactive Practice Studio (Clean Numbered Rows — Zero Clutter) -->
+    <section class="section section-alt" id="practice" aria-labelledby="practiceHeading">
+      <div class="shell">
+        <div class="section-bar">
+          <div>
+            <span class="mono section-kicker">02 &mdash; INTERACTIVE PRACTICE</span>
+            <h2 class="section-heading" id="practiceHeading">
+              How We <em>Work</em>
+            </h2>
+          </div>
+
+          <div class="studio-tabs" role="tablist" aria-label="Practice overview">
+            <button type="button" class="studio-tab is-active" role="tab" aria-selected="true" data-tab="services">
+              What I Handle
+            </button>
+            <button type="button" class="studio-tab" role="tab" aria-selected="false" data-tab="trial">
+              7-Day Free Trial
+            </button>
+            <button type="button" class="studio-tab" role="tab" aria-selected="false" data-tab="credentials">
+              Retainers &amp; Proof
+            </button>
+            <button type="button" class="studio-tab" role="tab" aria-selected="false" data-tab="faq">
+              Questions
+            </button>
+          </div>
+        </div>
+
+        <!-- Panel 1: Clean Numbered Expandable Service Rows (Matches the Clean Row Aesthetic!) -->
+        <div class="studio-panel is-active" id="panel-services" role="tabpanel">
+          <div class="clean-rows service-rows">
+            <div class="service-row is-open" data-service-row>
+              <span class="row-num">01</span>
+              <div class="row-strip service-strip">
+                <button type="button" class="service-trigger" aria-expanded="true">
+                  <span class="row-info">
+                    <span class="row-title">EXECUTIVE &amp; ADMIN</span>
+                    <span class="row-sub mono">Google Workspace &middot; Microsoft 365 &middot; Notion &middot; Slack</span>
+                  </span>
+                  <span class="row-circle service-circle" aria-hidden="true"><span>+</span></span>
+                </button>
+                <div class="service-body">
+                  <p>
+                    Keep your inbox calm, your calendar protected across time zones, and your cloud workspace
+                    organized with clear SOPs &mdash; without chasing updates.
+                  </p>
+                  <div class="service-tags mono">
+                    <span>Inbox Triage &amp; Drafting</span>
+                    <span>Calendar &amp; Time Zones</span>
+                    <span>Drive / Notion SOPs</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="service-row" data-service-row>
+              <span class="row-num">02</span>
+              <div class="row-strip service-strip">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="row-info">
+                    <span class="row-title">DATA &amp; SPREADSHEETS</span>
+                    <span class="row-sub mono">Excel &middot; Google Sheets &middot; SQL &middot; 8,500+ Cleaned Records</span>
+                  </span>
+                  <span class="row-circle service-circle" aria-hidden="true"><span>+</span></span>
+                </button>
+                <div class="service-body">
+                  <p>
+                    Turn messy workbooks and raw lists into accurate, decision-ready KPI dashboards and
+                    verified prospect research &mdash; backed by banking-grade precision.
+                  </p>
+                  <div class="service-tags mono">
+                    <span>Deduplication &amp; Validation</span>
+                    <span>XLOOKUP &amp; Pivot Dashboards</span>
+                    <span>Lead &amp; Market Research</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="service-row" data-service-row>
+              <span class="row-num">03</span>
+              <div class="row-strip service-strip">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="row-info">
+                    <span class="row-title">CRM &amp; MARKETING OPS</span>
+                    <span class="row-sub mono">GoHighLevel &middot; HubSpot &middot; Kit &middot; Canva</span>
+                  </span>
+                  <span class="row-circle service-circle" aria-hidden="true"><span>+</span></span>
+                </button>
+                <div class="service-body">
+                  <p>
+                    Keep leads moving cleanly through your funnels, tags spotless, email sequences firing
+                    properly, and branded decks or Canva assets ready on schedule.
+                  </p>
+                  <div class="service-tags mono">
+                    <span>CRM &amp; Funnel QA</span>
+                    <span>Sequences &amp; Tag Hygiene</span>
+                    <span>Canva Decks &amp; Scheduling</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="service-row" data-service-row>
+              <span class="row-num">04</span>
+              <div class="row-strip service-strip">
+                <button type="button" class="service-trigger" aria-expanded="false">
+                  <span class="row-info">
+                    <span class="row-title">AI &amp; AUTOMATION</span>
+                    <span class="row-sub mono">Blue Prism RPA &middot; Make &middot; Zapier &middot; n8n &middot; Python</span>
+                  </span>
+                  <span class="row-circle service-circle" aria-hidden="true"><span>+</span></span>
+                </button>
+                <div class="service-body">
+                  <p>
+                    Replace repetitive copy-paste busywork with dependable, human-verified automations and
+                    fast everyday IT troubleshooting from a Software Engineering graduate.
+                  </p>
+                  <div class="service-tags mono">
+                    <span>Workflow Automation</span>
+                    <span>AI Research &amp; Intake</span>
+                    <span>Databases &amp; Web Fixes</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Interactive 7-Day Free Trial Planner -->
+        <div class="studio-panel" id="panel-trial" role="tabpanel" hidden>
+          <div class="trial-strip">
+            <div class="trial-step">
+              <span class="mono">DAY 00</span>
+              <strong>10-min handover</strong>
+              <p>Send a Loom, voice note, or quick email with 1&ndash;3 neglected tasks.</p>
+            </div>
+            <div class="trial-step">
+              <span class="mono">DAYS 01&ndash;06</span>
+              <strong>Up to 10 hrs delivered</strong>
+              <p>Meticulous execution, documented SOPs, and daily end-of-day briefs.</p>
+            </div>
+            <div class="trial-step">
+              <span class="mono">DAY 07</span>
+              <strong>Your call &mdash; $0 risk</strong>
+              <p>Retain me on your terms, or keep all deliverables for an honest review.</p>
+            </div>
+          </div>
+
+          <div class="planner-box">
+            <div class="planner-top">
+              <span class="mono">TAP TASKS TO BUILD YOUR FREE WEEK</span>
+              <span class="mono planner-tally" id="plannerTally">0 selected &middot; $0 / 7 days</span>
+            </div>
+
+            <div class="chip-grid" id="taskGrid">
+              <label class="chip">
+                <input type="checkbox" value="Inbox &amp; calendar cleanup + rules" data-hours="3" />
+                <span>Inbox &amp; Calendar Cleanup <em>~3h</em></span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" value="Clean, dedupe &amp; format messy spreadsheets" data-hours="3" />
+                <span>Spreadsheet &amp; KPI Cleanup <em>~3h</em></span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" value="Build a verified research or lead list" data-hours="3" />
+                <span>Verified Research / Leads <em>~3h</em></span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" value="Organize Google Drive / Notion &amp; write SOPs" data-hours="2" />
+                <span>Drive / Notion + SOPs <em>~2h</em></span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" value="Audit or set up CRM / email automation" data-hours="4" />
+                <span>CRM &amp; Funnel QA <em>~4h</em></span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" value="Automate a repetitive weekly task with AI/scripts" data-hours="4" />
+                <span>Automate Busywork <em>~4h</em></span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" value="Prepare Canva assets or slide deck" data-hours="2" />
+                <span>Canva Assets / Deck <em>~2h</em></span>
+              </label>
+              <label class="chip">
+                <input type="checkbox" value="Custom task from my backlog" data-hours="2" />
+                <span>Custom Backlog Task <em>~2h</em></span>
+              </label>
+            </div>
+
+            <div class="planner-foot">
+              <span class="mono" id="plannerSub">Select 1&ndash;4 tasks to pre-fill your trial brief.</span>
+              <a href="#contact" class="btn-solid" id="lockTasksBtn">Pre-fill trial brief &darr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Retainers, Background & Client Words -->
+        <div class="studio-panel" id="panel-credentials" role="tabpanel" hidden>
+          <div class="sub-toggle" role="tablist" aria-label="Credentials view">
+            <button type="button" class="sub-pill is-active" data-sub="retainers" aria-selected="true">
+              Post-Trial Retainers
+            </button>
+            <button type="button" class="sub-pill" data-sub="background" aria-selected="false">
+              Background &amp; Security
+            </button>
+            <button type="button" class="sub-pill" data-sub="words" aria-selected="false">
+              Client Words
+            </button>
+          </div>
+
+          <div class="sub-view is-active" id="sub-retainers">
+            <div class="retainer-row">
+              <article class="retainer is-highlight">
+                <span class="mono">START HERE</span>
+                <h3>7-Day Free Trial</h3>
+                <p class="retainer-num">$0 <span class="mono">/ week</span></p>
+                <p class="retainer-copy">Up to 10 hours of real work, daily EOD updates, and 100% ownership of every file &amp; SOP.</p>
+                <a href="#contact" class="btn-solid">Claim free week</a>
+              </article>
+
+              <article class="retainer">
+                <span class="mono">STEADY COVERAGE</span>
+                <h3>Part-Time Retainer</h3>
+                <p class="retainer-num">$450 <span class="mono">/ month</span></p>
+                <p class="retainer-copy">10&ndash;15 hrs/week across admin, sheets, research &amp; CRM. Month-to-month, cancel anytime.</p>
+                <a href="#contact" class="btn-outline">Start with trial</a>
+              </article>
+
+              <article class="retainer">
+                <span class="mono">FULL OPERATIONS</span>
+                <h3>Dedicated Ops &amp; Tech VA</h3>
+                <p class="retainer-num">$950 <span class="mono">/ month</span></p>
+                <p class="retainer-copy">25&ndash;40 hrs/week covering full daily operations, workflow automation &amp; US/UK/EU overlap.</p>
+                <a href="#contact" class="btn-outline">Start with trial</a>
+              </article>
+            </div>
+          </div>
+
+          <div class="sub-view" id="sub-background" hidden>
+            <ul class="clean-list">
+              <li>
+                <span class="mono">2025 &ndash; PRESENT</span>
+                <div>
+                  <strong>IT Support, Database &amp; Admin Ops &mdash; Homebase Mortgage Bank</strong>
+                  <p>Daily banking databases, network reliability, compliance files, and Django/SQL expense workflows.</p>
+                </div>
+              </li>
+              <li>
+                <span class="mono">2023 &ndash; PRESENT</span>
+                <div>
+                  <strong>Independent Virtual Assistant &amp; Operations Partner</strong>
+                  <p>Recurring spreadsheets, web research, cloud file hierarchies, Canva assets, and weekly briefs.</p>
+                </div>
+              </li>
+              <li>
+                <span class="mono">APR &ndash; OCT 2024</span>
+                <div>
+                  <strong>Software Engineering &amp; Automation Intern &mdash; Waje Smart Solutions</strong>
+                  <p>Deployed Blue Prism RPA banking reconciliation workflows achieving 100% accuracy.</p>
+                </div>
+              </li>
+              <li>
+                <span class="mono">EDUCATION &amp; SECURITY</span>
+                <div>
+                  <strong>B.Sc. Software Engineering (4.2 GPA) &middot; Google Cybersecurity &middot; Cisco Ethical Hacker &middot; CEH AI</strong>
+                  <p>NDA-ready, password-manager workflow, and regulated banking confidentiality standards.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sub-view" id="sub-words" hidden>
+            <div class="quote-grid">
+              <blockquote class="quote-card">
+                <p>&ldquo;He did an immaculate job in making the portfolio website.&rdquo;</p>
+                <footer>
+                  <strong>John Okeke Okoye</strong>
+                  <span class="mono">Google</span>
+                </footer>
+              </blockquote>
+              <blockquote class="quote-card">
+                <p>&ldquo;I strongly recommend this individual.&rdquo;</p>
+                <footer>
+                  <strong>Damola Badmus</strong>
+                  <span class="mono">Solid Fintech Company</span>
+                </footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 4: Clean Interactive FAQ -->
+        <div class="studio-panel" id="panel-faq" role="tabpanel" hidden>
+          <div class="faq-stack">
+            <details class="faq" open>
+              <summary>
+                <span>Why offer a free 7-day trial of real work?</span>
+                <span class="mono faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                It is the fastest, cleanest way to prove capability without three rounds of interviews.
+                Even if you aren&rsquo;t hiring right away, an honest two-sentence recommendation helps grow
+                my independent practice.
+              </p>
+            </details>
+
+            <details class="faq">
+              <summary>
+                <span>What happens on Day 7 if I decide not to retain you?</span>
+                <span class="mono faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Zero invoices and zero awkwardness. You keep every spreadsheet, SOP, research list, and
+                workflow delivered during the week.
+              </p>
+            </details>
+
+            <details class="faq">
+              <summary>
+                <span>How do you protect confidential business data?</span>
+                <span class="mono faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                I work daily inside a regulated mortgage bank and hold Google Cybersecurity, Cisco Ethical
+                Hacker, and CEH AI certifications. I sign your NDA before Day 1 and work exclusively inside
+                least-privilege accounts.
+              </p>
+            </details>
+
+            <details class="faq">
+              <summary>
+                <span>Which time zones do you support?</span>
+                <span class="mono faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Based in Lagos (WAT / UTC+1) with clean overlap across UK, Europe, and US East Coast
+                business hours &mdash; plus smooth async delivery via Loom, Slack, Notion, and Email.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter IV: Quiet Closing Contact -->
+    <section class="section contact-section" id="contact" aria-labelledby="contactHeading">
+      <div class="shell contact-shell">
+        <div class="contact-header">
+          <span class="mono section-kicker">03 &mdash; BEGIN</span>
+          <h2 class="contact-title" id="contactHeading">
+            Ready for a <em>calmer</em> week?
+          </h2>
+          <p class="contact-sub">
+            Share 1&ndash;3 tasks you want off your plate. I reply within a few hours with a clear Day 1 plan.
+          </p>
+
+          <div class="contact-mode" role="tablist" aria-label="Contact options">
+            <button type="button" class="sub-pill is-active" data-contact-mode="brief" aria-selected="true">
+              Send a Trial Brief
+            </button>
+            <button type="button" class="sub-pill" data-contact-mode="direct" aria-selected="false">
+              Direct Channels
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-pane is-active" id="contact-brief">
+          <form
+            name="free-trial-request"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            id="trialForm"
+            class="brief-form"
+          >
+            <input type="hidden" name="form-name" value="free-trial-request" />
+            <p class="sr-only">
+              <label>Don&rsquo;t fill this out: <input name="bot-field" /></label>
+            </p>
+
+            <div class="brief-row">
+              <div class="field">
+                <label for="clientName" class="mono">NAME *</label>
+                <input type="text" id="clientName" name="name" placeholder="Alex Morgan" required />
+              </div>
+              <div class="field">
+                <label for="clientEmail" class="mono">WORK EMAIL *</label>
+                <input type="email" id="clientEmail" name="email" placeholder="alex@company.com" required />
+              </div>
+            </div>
+
+            <div class="brief-row">
+              <div class="field">
+                <label for="clientCompany" class="mono">COMPANY / ROLE</label>
+                <input type="text" id="clientCompany" name="company" placeholder="Founder at Studio" />
+              </div>
+              <div class="field">
+                <label for="clientTimezone" class="mono">TIME ZONE</label>
+                <select id="clientTimezone" name="timezone">
+                  <option value="US Eastern (EST/EDT)">US Eastern (EST/EDT)</option>
+                  <option value="US Pacific (PST/PDT)">US Pacific (PST/PDT)</option>
+                  <option value="UK (GMT/BST)">UK (GMT/BST)</option>
+                  <option value="Europe (CET/CEST)">Europe (CET/CEST)</option>
+                  <option value="Africa / WAT (UTC+1)">Africa / WAT (UTC+1)</option>
+                  <option value="Other / Async">Other / Async</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="trialTasks" class="mono">WHAT SHOULD WE HANDLE IN YOUR FREE WEEK? *</label>
+              <textarea
+                id="trialTasks"
+                name="tasks"
+                rows="3"
+                placeholder="Clean up our client spreadsheet, organize Google Drive with SOPs, or audit our CRM..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="brief-actions">
+              <button type="submit" class="btn-solid">Request 7-day free trial</button>
+              <div class="quick-handoff mono">
+                <span>OR VIA</span>
+                <button type="button" class="text-link" id="sendEmailBtn">Email &nearr;</button>
+                <button type="button" class="text-link" id="sendWhatsAppBtn">WhatsApp &nearr;</button>
+              </div>
+            </div>
+
+            <div class="form-feedback mono" id="formFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="contact-pane" id="contact-direct" hidden>
+          <div class="direct-ledger">
+            <a href="mailto:Ibrahimikokoshaffi@gmail.com?subject=7-Day%20Free%20VA%20Trial%20Request" class="direct-row">
+              <span class="mono">EMAIL</span>
+              <strong>Ibrahimikokoshaffi@gmail.com</strong>
+            </a>
+            <a href="https://wa.me/2349049055463?text=Hi%20Shaffi%2C%20I%27d%20like%20to%20claim%20the%207-day%20free%20VA%20trial!" target="_blank" rel="noopener" class="direct-row">
+              <span class="mono">WHATSAPP</span>
+              <strong>+234 904 905 5463</strong>
+            </a>
+            <a href="https://www.linkedin.com/in/shaffi-ibrahim-ikoko-665513336/" target="_blank" rel="noopener" class="direct-row">
+              <span class="mono">LINKEDIN</span>
+              <strong>shaffi-ibrahim-ikoko</strong>
+            </a>
+            <a href="https://github.com/Shaffizy" target="_blank" rel="noopener" class="direct-row">
+              <span class="mono">GITHUB</span>
+              <strong>github.com/Shaffizy</strong>
+            </a>
+            <a href="https://x.com/shaffi1_0?s=21" target="_blank" rel="noopener" class="direct-row">
+              <span class="mono">X / TWITTER</span>
+              <strong>@shaffi1_0</strong>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Restrained Signature Footer -->
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <div class="footer-brand">
+        <span class="footer-sig">Shaffi <em>Ibrahim-Ikoko</em></span>
+        <span class="mono footer-copy">&copy; 2026 &middot; Lagos, Nigeria</span>
+      </div>
+
+      <div class="footer-links mono">
+        <a href="assets/Shaffi_Ibrahim-Ikoko_VA_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+        <a href="https://github.com/Shaffizy" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/shaffi-ibrahim-ikoko-665513336/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/shaffi1_0?s=21" target="_blank" rel="noopener">X</a>
+        <a href="mailto:Ibrahimikokoshaffi@gmail.com">Email</a>
+        <a href="#top">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Clean Visual Project Drawer -->
+  <div class="work-modal" id="workModal" role="dialog" aria-modal="true" aria-labelledby="workModalTitle" hidden>
+    <div class="work-modal-backdrop" id="workModalBackdrop"></div>
+    <div class="work-modal-sheet">
+      <div class="work-modal-head">
+        <span class="mono" id="workModalMeta">PROJECT</span>
+        <button type="button" class="row-circle modal-close" id="workModalClose" aria-label="Close project preview">&times;</button>
+      </div>
+      <div class="work-modal-shot">
+        <img src="" alt="" id="workModalImg" />
+      </div>
+      <h3 class="work-modal-title" id="workModalTitle"></h3>
+      <p class="work-modal-desc" id="workModalDesc"></p>
+      <div class="preview-stack mono" id="workModalStack"></div>
+      <div class="work-modal-actions" id="workModalActions"></div>
+    </div>
+  </div>
+
+  <script src="assets/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
