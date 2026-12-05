@@ -527,46 +527,72 @@ button {
 .menu-btn {
   display: none;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
-  gap: 6px;
-  width: 34px;
-  height: 34px;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.menu-btn:hover {
+  border-color: var(--accent);
 }
 
 .menu-btn span {
   display: block;
-  width: 22px;
+  width: 18px;
   height: 1.5px;
   background: var(--ink);
   transition: transform 0.28s var(--ease);
 }
 
-.menu-btn[aria-expanded="true"] span:first-child { transform: translateY(3.75px) rotate(45deg); }
-.menu-btn[aria-expanded="true"] span:last-child { transform: translateY(-3.75px) rotate(-45deg); }
+.menu-btn[aria-expanded="true"] span:first-child { transform: translateY(3.25px) rotate(45deg); }
+.menu-btn[aria-expanded="true"] span:last-child { transform: translateY(-3.25px) rotate(-45deg); }
+
+body.menu-open .topbar {
+  background: var(--bg);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom-color: var(--line);
+}
 
 .mobile-menu {
   position: fixed;
-  inset: 76px 0 0 0;
+  top: 64px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 75;
   background: var(--bg);
   border-top: 1px solid var(--line);
-  transform: translateY(-102%);
+  overflow-y: auto;
+  transform: translateY(-16px);
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
-  transition: transform 0.4s var(--ease), opacity 0.3s ease;
+  transition: transform 0.35s var(--ease), opacity 0.28s ease, visibility 0.28s ease;
 }
 
 .mobile-menu.is-open {
   transform: translateY(0);
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
 }
 
 .mobile-menu-inner {
-  height: 100%;
-  padding-block: 36px;
+  min-height: 100%;
+  padding-top: 24px;
+  padding-bottom: max(28px, env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 32px;
 }
 
 .mobile-links {
@@ -575,19 +601,38 @@ button {
 }
 
 .mobile-links a {
-  padding: 18px 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
   border-bottom: 1px solid var(--line);
   font-family: var(--serif);
-  font-size: clamp(32px, 8vw, 46px);
+  font-size: clamp(26px, 6.8vw, 36px);
   font-style: italic;
+  line-height: 1.15;
   color: var(--ink);
+  transition: color 0.2s ease, padding-left 0.25s var(--ease);
+}
+
+.mobile-links a:hover {
+  color: var(--accent);
+  padding-left: 6px;
+}
+
+.mobile-links a .mono {
+  color: var(--accent);
+  font-style: normal;
+  font-size: 11.5px;
 }
 
 .mobile-menu-foot {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 16px;
+  padding-top: 8px;
 }
 
 /* ==========================================================================
@@ -1502,7 +1547,23 @@ body.is-ready .portrait-img {
   }
 }
 
-@media (max-width: 760px) {
+@media (max-width: 860px) {
+  .topbar {
+    height: 64px;
+    background: var(--header-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom-color: var(--line);
+  }
+
+  .topbar-inner {
+    gap: 12px;
+  }
+
+  .wordmark-serif {
+    font-size: 24px;
+  }
+
   .nav,
   .topbar-end .swatch-group,
   .cv-pill,
@@ -1510,8 +1571,18 @@ body.is-ready .portrait-img {
     display: none;
   }
 
+  .topbar-end {
+    gap: 0;
+  }
+
   .menu-btn { display: flex; }
 
+  .hero {
+    padding-top: calc(64px + 28px);
+  }
+}
+
+@media (max-width: 760px) {
   .clean-row,
   .service-row {
     grid-template-columns: 1fr;
@@ -1525,6 +1596,19 @@ body.is-ready .portrait-img {
     grid-template-columns: 64px 1fr 40px;
     gap: 14px;
     padding: 10px 14px 10px 10px;
+  }
+
+  .studio-tabs {
+    width: 100%;
+    border-radius: 14px;
+    justify-content: space-between;
+  }
+
+  .studio-tab {
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 9px 12px;
+    font-size: 12.5px;
   }
 
   .brief-row,
